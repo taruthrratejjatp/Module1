@@ -23,3 +23,4 @@ Hello World
 ```
 
 ## Result
+write a Python program to read a string from the user and then print it is successfully completed
